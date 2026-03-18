@@ -1,0 +1,7 @@
+mlflow==2.20.3
+seaborn
+scikit-learn
+numpy
+pandas
+matplotlib
+joblib
